@@ -30,11 +30,9 @@ On the MkI, selecting a Preset unmutes its Part if it was muted. Before this bui
 |---|---|
 | **Edit + Select** | Copy the current Preset. |
 | **Edit + Skip** | Paste into the Preset you've moved to with the white keys. |
-| **Edit + Mute** or **Edit + Skip** | Insert: duplicate the current Preset into the next slot and push the rest down. See the note below. |
+| **Edit + Mute** | Insert: duplicate the current Preset into the next slot and push the rest down. |
 
-:::caution[Unconfirmed]
-The v3.0 guide gives two shortcuts for insert. Its Shortcuts table says **Edit + Mute**. Its Tips page says **Edit + Skip**, the same combo as paste. No release note settles it.
-:::
+The panel shows these too: Paste, Insert, and Copy are printed next to Skip, Mute, and Select. The Tips page of the v3.0 guide gives Edit + Skip for insert, which doesn't match the panel.
 
 You can paste between Parts if both have the same type (Mono, Chord, Drum) and the same maximum length.
 

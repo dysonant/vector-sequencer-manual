@@ -5,7 +5,9 @@ sidebar:
   order: 2
 ---
 
-![Vector front panel](../../../assets/front-panel.png)
+![Front panel of the Vector MkII](../../../assets/front-panel.png)
+
+The photo shows the MkII. The tables below cover the jacks and controls.
 
 ## Jacks
 

@@ -41,7 +41,7 @@ sidebar:
 |---|---|---|
 | Edit + Select | Copy Preset or Scene | Presets, Scenes |
 | Edit + Skip | Paste Preset or Scene | Presets, Scenes |
-| Edit + Mute or Edit + Skip | Insert Preset ([unconfirmed](/performance/presets-scenes/#copy-paste-and-insert)) | Presets |
+| Edit + Mute | Insert Preset | Presets |
 | Edit + white key | Length override | Step edit |
 | Edit + Prev / Next | Undo / save edits (same as Cue) | Step edit |
 | Edit + turn | Fine velocity in NUM readout; change a custom Dashboard encoder's parameter (MkII 4.0 beta) | Velocity, Dashboard |
