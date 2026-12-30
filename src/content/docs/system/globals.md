@@ -13,7 +13,7 @@ This page covers GENERL. See [Parts](/parts/parts/#part-setup) and [Routing](/sy
 
 | Page | Contents |
 |---|---|
-| **1: Tempo, Sync, Key** | Tempo (up to 240 BPM in the 4.0 beta), swing, sync mode, global key and scale, and the Preset Playlist master switch. The firmware version is shown top-left of the second OLED. See [Sync](/system/sync/). |
+| **1: Tempo, Sync, Key** | Tempo (up to 240 BPM in the MkII 4.0 beta), swing, sync mode, global key and scale, and the Preset Playlist master switch. The firmware version is shown top-left of the second OLED. See [Sync](/system/sync/). |
 | **2: Fills** | Fill Preset editing. See [Fills](/performance/fills/). |
 | **3: Tuning** | Load up to two MTS tunings from the SD card. See [Tunings](/sequencing/keys-scales-tunings/#tunings). |
 | **4: Misc** | See below. |
@@ -22,10 +22,10 @@ This page covers GENERL. See [Parts](/parts/parts/#part-setup) and [Routing](/sy
 | **7: Backplane** | Modules connected over the Five12 Backplane, such as a QV-L. See [Sync](/system/sync/#five12-backplane). |
 | **8: USB Status** | Connection status for both USB ports. If a MIDI device acts strangely, check it's identified correctly here. Connect iOS devices with Apple's Camera Adapter. |
 
-:::note[Changed in 4.0 beta]
+:::note[Changed in MkII 4.0 beta]
 MIDI Input Zones settings are on page 7 in the MkII 4.0 beta. In release firmware page 7 is Backplane. The notes don't say where Backplane and USB Status went, so look for them with encoder 9.
 
-The 4.0 beta also raised the maximum tempo to 240 BPM (MkII beta 3). The sources don't give the earlier maximum.
+The MkII 4.0 beta also raised the maximum tempo to 240 BPM (MkII beta 3). The sources don't give the earlier maximum.
 :::
 
 Sync mode is a cue setting: turn to choose, push to apply.

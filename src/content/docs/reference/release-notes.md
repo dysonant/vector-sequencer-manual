@@ -24,8 +24,7 @@ Feature changes are folded into the rest of this manual. This page lists what ch
 | Build | Changes |
 |---|---|
 | Beta 2 | MIDI CC map. TRNS Link. |
-
-Five12's own notes for this build haven't been checked yet.
+| Beta 1 | Random Walk modes and FWD2 direction. Reset on next bar after length-override Fills. |
 
 ## MkII: 3.x
 

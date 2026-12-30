@@ -34,17 +34,17 @@ The right column holds **Run** and **Master Rec**.
 Scenes 17 to 32 can be reached from the Session page, on a second sub-page. Before, only Scenes 1 to 16 could. The MkI notes don't mention this.
 :::
 
-### Button colors (4.0 beta)
+### Button colors (MkII 4.0 beta)
 
 In the MkII 4.0 beta, the top row and scene buttons are lavender when they can do something, another color when active, and unlit when they aren't active anywhere. A newly cued Scene's pad blinks (beta 12). In release firmware it's red without blinking.
 
-### Lane mutes (4.0 beta)
+### Lane mutes (MkII 4.0 beta)
 
-:::note[Changed in 4.0 beta]
+:::note[Changed in MkII 4.0 beta]
 The diagram and table above show release firmware, where each Part's mutes have a fixed place. MkII beta 12 changed this so that eight drum lanes fit.
 :::
 
-In the 4.0 beta, lane mutes are laid out per Part as needed:
+In the MkII 4.0 beta, lane mutes are laid out per Part as needed:
 
 - One Drum Part fills a whole row with its mutes.
 - One Chord Part and one Drum Part take a row each.
@@ -100,6 +100,6 @@ Chord Parts are edited one voice at a time. The bottom four pads of the right co
 
 Shows 16 steps per page. Each lane gets two rows (steps 1 to 8, then 9 to 16), in alternating colors. Left and right arrows page through longer patterns.
 
-:::note[Changed in 4.0 beta]
+:::note[Changed in MkII 4.0 beta]
 MkII beta 12 supports all 8 lanes. The Up and Down buttons switch between lanes 1 to 4 and 5 to 8, and show which set you're editing. Release firmware has four lanes, which fit on one page.
 :::

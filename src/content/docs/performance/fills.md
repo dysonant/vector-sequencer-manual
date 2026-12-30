@@ -22,7 +22,7 @@ These work on any step edit page except Seq Ctl, and on the Fills page in Global
 While a Fill is active, a small badge with the Fill level appears on the first OLED between steps 3 and 4 (not on Step Len or Seq Ctl pages).
 
 :::note[Changed in 4.0 beta]
-From MkII beta 7, the sequence resets on the next bar after a Fill that overrides its length. Release firmware has no automatic reset here.
+From MkI beta 1 and MkII beta 7, the sequence resets on the next bar after a Fill that overrides its length. Release firmware has no automatic reset here.
 :::
 
 ## Editing Fill Presets

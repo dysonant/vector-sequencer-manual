@@ -5,7 +5,7 @@
 - v3.0 User Guide (PDF). Images are cropped from it.
 - MkI README through 2.9.102, MkII README through 3.0.103, MkII 4.0 README through beta 15.
 - [five12.com/hq/Support](https://five12.com/hq/Support) for which builds are current (checked 2026-12-30).
-- MkI 4.0 beta 2: no README in the project. Its MIDI CC map and TRNS Link come from [Synthtopia, 2025-12-08](https://www.synthtopia.com/content/2025/12/08/five12-releases-new-firmware-for-vector-qv-l/).
+- MkI 4.0 README through beta 2, from the firmware download on that page.
 
 ## To check on the hardware
 
@@ -23,16 +23,15 @@
 7. **MIDI CC map in the 4.0 beta.** Which page has its settings?
 8. **Globals after page 6 in the 4.0 beta.** Where did Backplane and USB Status go?
 9. **8-lane drums in the 4.0 beta.** Do gate outputs, Mute Voice, Swap Voice, the drum generators, and SPR CH cover lanes 5 to 8?
-10. **MkI 4.0 beta 2.** Which 4.0 features does it have besides the CC map and TRNS Link?
-11. **MkI Expander on the MkII.** What didn't work before 4.0 beta 9?
-12. **MkI generators EC-P, MINM, OSTN, HEVY.** Still in 2.9.102?
+10. **MkI Expander on the MkII.** What didn't work before 4.0 beta 9?
+11. **MkI generators EC-P, MINM, OSTN, HEVY.** Still in 2.9.102?
 
 ### Not on a page yet
 
-13. **Velocity output range on the MkI.** The 0 to 7V figure is only in the MkII notes.
-14. **DIR and RESET cues on the MkII.** 2.9.70 lists it as a known issue that they don't land in time while running. No later note says it was fixed.
-15. **MkI features the MkI notes don't mention.** Templates, 2-bar Preset Sync, the MUTE target, global Part 1 sub-sequencers, and Launchpad Scenes 17 to 32 are marked MkII because only the MkII notes have them.
-16. **Launchpad lane mutes in the 4.0 beta.** The notes say rows 3 and 4 in one place and rows 4 and 5 in another. The manual uses 4 and 5, which matches the guide's diagram.
+12. **Velocity output range on the MkI.** The 0 to 7V figure is only in the MkII notes.
+13. **DIR and RESET cues on the MkII.** 2.9.70 lists it as a known issue that they don't land in time while running. No later note says it was fixed.
+14. **MkI features the MkI notes don't mention.** Templates, 2-bar Preset Sync, the MUTE target, global Part 1 sub-sequencers, and Launchpad Scenes 17 to 32 are marked MkII because only the MkII notes have them.
+15. **Launchpad lane mutes in the 4.0 beta.** The notes say rows 3 and 4 in one place and rows 4 and 5 in another. The manual uses 4 and 5, which matches the guide's diagram.
 
 ## Left out
 

@@ -36,7 +36,7 @@ Before this build the Vector didn't stop on its own when the clock stopped, and 
    - **Cr/1** or **Cr/4**: optional reset. Parts reset only if their Seq Ctl Reset is set to **EXT**.
 3. Start and stop with **Run**.
 
-### Tap tempo (4.0 beta)
+### Tap tempo (MkII 4.0 beta)
 
 New in MkII 4.0 beta 3.
 

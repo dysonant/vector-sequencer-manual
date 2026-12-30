@@ -16,7 +16,7 @@ Each Part has its own Presets: up to 44 on the MkII, depending on the Part's max
 
 Preset changes happen on the next bar by default. Change this with **Preset Sync** in [Sequence controls](/sequencing/sequence-controls/#presets-and-display). Selecting an empty Preset marks it as used.
 
-:::note[Changed in 4.0 beta]
+:::note[Changed in MkII 4.0 beta]
 From MkII beta 12, an empty Preset stays marked empty until you edit something in it, which keeps the Preset grid clean. This applies to the Vector and the Launchpad.
 :::
 

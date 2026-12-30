@@ -21,7 +21,7 @@ sidebar:
 | Shift + Skip / Mute / Select | Clear all skips, mutes, or selections | Step edit |
 | Shift + Cue | Latch all pending cue edits | Seq Ctl |
 | Shift + turn | Larger value jumps | Everywhere |
-| Shift + Edit + turn | Change a custom Dashboard encoder's Part (4.0 beta) | Dashboard |
+| Shift + Edit + turn | Change a custom Dashboard encoder's Part (MkII 4.0 beta) | Dashboard |
 
 ## Cue
 
@@ -33,7 +33,7 @@ sidebar:
 | Cue + white key | Fill (release to stop, hold Shift while releasing to latch) | Step edit, Presets, Globals Fills |
 | Cue + Skip / Mute / Select | Recall stored skip/mute/select set | Step edit |
 | Shift + Cue + Skip / Mute / Select | Store skip/mute/select set | Step edit |
-| Cue (on Globals General) | Tap tempo (4.0 beta) | Globals |
+| Cue (on Globals General) | Tap tempo (MkII 4.0 beta) | Globals |
 
 ## Edit
 
@@ -44,7 +44,7 @@ sidebar:
 | Edit + Mute or Edit + Skip | Insert Preset ([unconfirmed](/performance/presets-scenes/#copy-paste-and-insert)) | Presets |
 | Edit + white key | Length override | Step edit |
 | Edit + Prev / Next | Undo / save edits (same as Cue) | Step edit |
-| Edit + turn | Fine velocity in NUM readout; change a custom Dashboard encoder's parameter (4.0 beta) | Velocity, Dashboard |
+| Edit + turn | Fine velocity in NUM readout; change a custom Dashboard encoder's parameter (MkII 4.0 beta) | Velocity, Dashboard |
 | Edit + push step encoder | Toggle custom chord | Chord Pitch page |
 | Edit + Next (when loading) | Load a template in place (MkII) | Project load |
 | Edit + Skip / Mute / Select | Invert skips, mutes, or selections | Step edit |

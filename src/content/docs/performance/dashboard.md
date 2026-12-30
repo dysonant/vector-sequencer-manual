@@ -27,7 +27,7 @@ These scale every step in that Part.
 
 ## Custom pages
 
-:::note[Changed in 4.0 beta]
+:::note[Changed in MkII 4.0 beta]
 The MkII 4.0 beta (beta 13-15) adds two pages, **CUSTOM1** and **CUSTOM2**, before all the others, so they're what you see first when you enter the Dashboard. In release firmware there are no custom pages, and the Dashboard starts with START.
 :::
 

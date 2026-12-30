@@ -46,12 +46,24 @@ These are in the MkII release firmware but aren't in the MkI release notes:
 
 ## Features in the 4.0 beta
 
-This list comes from the MkII 4.0 beta 15 notes. MkI beta 2 has the MIDI CC map and TRNS Link. Whether it has anything else on this list isn't confirmed.
+From the notes for MkI beta 2 and MkII beta 15.
+
+**Both models**
+
+- Random Walk and FWD2 directions
+- MIDI CC map
+- Sequence reset after Fills that override length
+
+**MkI only, because the MkII already has it**
+
+- TRNS Link
+
+**MkII only**
 
 - 8-lane Drum Parts
 - Custom Dashboard pages
-- MIDI Input Zones and MIDI CC map
-- Random Walk and FWD2 directions
+- MIDI Input Zones
+- Empty Presets that stay empty until edited
 - Tap tempo (TT/C sync and manual tap)
 - Max tempo 240 BPM
 - S1/S2 on CV X and Y

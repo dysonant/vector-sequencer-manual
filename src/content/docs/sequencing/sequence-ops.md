@@ -11,7 +11,7 @@ Hold **Shift** and press a white key. Each operation's name is printed verticall
 
 | Key | Op | What it does |
 |---|---|---|
-| 1 | **Dbl** | Doubles the pattern. In the 4.0 beta (MkII beta 4), this copies all 8 drum lanes. |
+| 1 | **Dbl** | Doubles the pattern. In the MkII 4.0 beta (MkII beta 4), this copies all 8 drum lanes. |
 | 2 | **Inv** | Inverts pitches around the base pitch. |
 | 3 | **Gen** | Generates a new sequence with the algorithm set in Seq Ctl. |
 | 4 | **Evo** | Evolves the current sequence with the style set in Seq Ctl. |

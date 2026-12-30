@@ -41,7 +41,7 @@ Drum note numbers are set in the [Drum map](/parts/drum-parts/#drum-map).
 
 ## MIDI input zones
 
-:::note[4.0 beta]
+:::note[MkII 4.0 beta]
 MIDI Zones are new in the MkII 4.0 beta. Release firmware can route a whole MIDI input, but can't split it by channel or note range.
 :::
 
@@ -50,7 +50,7 @@ Zones isolate incoming MIDI by source, channel, and note range. Their settings a
 ## MIDI CC map
 
 :::note[4.0 beta]
-The CC map is new in the 4.0 beta, for the MkII and for the MkI (beta 2). The MkII notes don't say which page its settings are on.
+The CC map is new in the 4.0 beta, for the MkI (beta 2) and the MkII. The notes don't say which page its settings are on.
 :::
 
 Maps incoming MIDI CCs to parameters on each Part. On the MkII it works on all MIDI inputs from beta 7. The current targets are the main Seq Ctl parameters: Start, Length, Dir, Reset, Rate, Mode, Oct, and Trans.

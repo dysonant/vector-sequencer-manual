@@ -15,7 +15,7 @@ Press **Modulation** and turn encoder 9 to the fifth page.
 2. **Target**: see below.
 3. **Amount**: -100% to 100%. 50% is a good start. At 100%, the input can sweep the whole range of the target.
 
-:::note[Changed in 4.0 beta]
+:::note[Changed in MkII 4.0 beta]
 New Parts start with **PIT2** as the target (MkII beta 13-15). The notes don't say what the default was before.
 :::
 

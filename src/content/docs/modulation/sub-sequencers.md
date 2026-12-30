@@ -42,4 +42,4 @@ Mute isn't a sub-sequencer target, but you can set a Part 1 sub-sequencer to NON
 2. Scroll to the page with the output you want.
 3. Turn the encoder to pick the Part, then hold **Shift** and turn to pick **S1** or **S2**.
 
-Any Velocity output can do this. In the 4.0 beta (MkII beta 13-15), **CV X** and **CV Y** can as well.
+Any Velocity output can do this. In the MkII 4.0 beta (MkII beta 13-15), **CV X** and **CV Y** can as well.

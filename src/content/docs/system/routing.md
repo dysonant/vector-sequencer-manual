@@ -30,7 +30,7 @@ Assign these to a Part, then hold **Shift** and turn to choose **P** (pitch), **
 
 :::note[Changed in MkII 2.9.72 and 4.0 beta]
 - **2.9.65 to 2.9.72:** CV X and CV Y could only output pitch.
-- **4.0 beta 13-15:** Shift + turn also offers the sub-sequencers, **S1** and **S2**.
+- **MkII 4.0 beta 13-15:** Shift + turn also offers the sub-sequencers, **S1** and **S2**.
 :::
 
 ## Run, Clock, Reset
@@ -63,4 +63,4 @@ USB A, USB B, MIDI-1, MIDI-2, and the Expander's JX MIDI port each have eight sl
 
 Any CV or MIDI output can listen directly to a MIDI source (USB A, USB B, or JxMID) instead of a Part. This gives MIDI-to-CV conversion without putting a Part in REC THRU. It handles legato and low-note priority, and passes aftertouch (from MkI 2.9.91).
 
-The 4.0 beta adds [MIDI Zones](/system/midi/#midi-input-zones) as sources, for filtering by channel and note range.
+The MkII 4.0 beta adds [MIDI Zones](/system/midi/#midi-input-zones) as sources, for filtering by channel and note range.

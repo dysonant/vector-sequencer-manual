@@ -37,7 +37,7 @@ Before MkI 2.9.47, a latched cue didn't wait for Preset Sync. Following the 2-ba
 
 Forwards, backwards, alternating with or without repeated ends, and random.
 
-The **4.0 beta** (MkII beta 7) adds:
+The **4.0 beta** (MkI beta 1, MkII beta 7) adds:
 
 | Mode | Behavior |
 |---|---|
@@ -98,7 +98,7 @@ Adds random variation to **Velocity** and **Timing** (groove).
 |---|---|
 | **Preset Sync** | When Preset changes happen: immediately, next beat, next bar, every 2 bars (MkII only), or end of pattern (PTN). Bar is the default. |
 | **Reset on Preset Change** | Whether the sequence resets when you change Presets. |
-| **TRNS Link** | MkII, or MkI with the 4.0 beta. When on, transposing any linked Part by semitone sets the same TRANS on all linked Parts. |
+| **TRNS Link** | MkII, or MkI with 4.0 beta 2. When on, transposing any linked Part by semitone sets the same TRANS on all linked Parts. |
 | **Velocity Readout** | BAR (default) or NUM. |
 | **Chance Bar Mode** | Whether the Chance PTN page counts musical bars or pattern repeats. |
 
@@ -136,6 +136,6 @@ The v3.0 guide and the MkII 2.9.72 release note give different pages for the set
 | Key, Scale, Tuning | Page 4 in the screenshot, page 2 in the text for Key and Scale | Page 2 |
 | Preset Sync, Reset on Preset Change, Velocity Readout, Chance Bar Mode | Page 5 | Not mentioned |
 
-TRNS Link is on page 5 (MkII 3.0.12), and custom random walk settings are on page 3 (4.0 beta). The MIDI and Drum Map pages have no number in the guide.
+TRNS Link is on page 5 (MkII 3.0.12 and MkI 4.0 beta 2), and custom random walk settings are on page 3 (4.0 beta). The MIDI and Drum Map pages have no number in the guide.
 
 On the MkI, build 2.9.90 rearranged pages 2 and 3 to match the v3.0 guide more closely. Earlier MkI builds put Preset Sync and Scale on page 3.

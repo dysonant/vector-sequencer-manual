@@ -7,7 +7,7 @@ sidebar:
 
 Parts 5 to 8 can be Drum Parts, each with four lanes (Five12 also calls them voices). Create one the same way as a [Chord Part](/parts/chord-parts/#making-a-chord-part), choosing **DRUM**.
 
-:::note[Changed in 4.0 beta]
+:::note[Changed in MkII 4.0 beta]
 Drum Parts have **8 lanes** in the MkII 4.0 beta, up from 4. Support arrived in stages:
 
 - **Beta 3:** 8 lanes.
@@ -48,7 +48,7 @@ On a MIDI output's Routing page, turn any encoder to select the Drum Part. **SPR
 In Seq Ctl, turn encoder 9 to **DRUM MAP** to set each lane's MIDI note and name.
 
 :::caution[Unconfirmed]
-The v3.0 guide describes the Drum Map for four lanes. The 4.0 beta notes don't say whether it covers all eight.
+The v3.0 guide describes the Drum Map for four lanes. The MkII 4.0 beta notes don't say whether it covers all eight.
 :::
 
 | Encoder | Setting |
@@ -71,7 +71,7 @@ Cell-based algorithms build short random patterns (usually 2 to 8 steps), repeat
 | **SPRS** | Sparse: cell-based, tuned for longer patterns. |
 | **RND1, RND2, RND3** | Increasing randomization. |
 
-The v3.0 guide describes these for four lanes. The 4.0 beta notes don't say how they treat lanes 5 to 8.
+The v3.0 guide describes these for four lanes. The MkII 4.0 beta notes don't say how they treat lanes 5 to 8.
 
 ## Drum-only chance ops
 
