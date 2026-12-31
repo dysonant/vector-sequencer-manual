@@ -45,7 +45,11 @@ Whether PTN counts musical bars or pattern repeats is set by **Chance Bar Mode**
 | Mute Voice | Drum Parts only. Mutes specific voices. |
 | Swap Voice | Drum Parts only. Swaps two voices. |
 
-The icons for Mute Voice and Swap Voice above show the four drum lanes of release firmware. The sources don't say how these two operations handle the eight lanes in the [MkII 4.0 beta](/parts/drum-parts/).
+The icons for Mute Voice and Swap Voice above show the four drum lanes of release firmware.
+
+:::caution[Unconfirmed]
+In the [MkII 4.0 beta](/parts/drum-parts/), Drum Parts have eight lanes, and some chance ops don't cover all of them. Five12 hasn't said which ones.
+:::
 
 :::note[Changed in MkII 2.9.73]
 Before this build, velocity and gate operations had no effect in Chance-2.

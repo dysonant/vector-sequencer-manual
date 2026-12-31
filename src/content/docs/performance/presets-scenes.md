@@ -65,15 +65,19 @@ Changing a Preset in a Scene doesn't trigger it; re-trigger the Scene. Changing 
 
 ### When Scenes change
 
-- **MkII:** each Part follows its own [Preset Sync](/sequencing/sequence-controls/#presets-and-display) setting, because triggering a Scene just triggers a Preset on each affected Part.
-- **MkI:** every Scene change lands on the next bar.
+- **MkII:** each Part follows its own [Preset Sync](/sequencing/sequence-controls/#presets-and-display) setting, because triggering a Scene just triggers a Preset on each affected Part. That includes the 2-bar setting, from MkII 3.0.12. Preset Sync is BAR by default, so Scenes change on the next bar unless you change it. Parts with different settings can change at different times.
+- **MkI:** every Scene change lands on the next bar, according to the 2.9.96 release note.
 
 :::note[Changed in MkI 2.9.96]
 On the MkI, Scene changes weren't all held to the next bar before this build.
 :::
 
+:::note[Different in the v3.0 guide]
+The guide says Scene changes always wait for the bar. On the MkII that's only true for Parts with Preset Sync set to BAR.
+:::
+
 :::caution[Unconfirmed]
-The MkII behavior comes from the 3.0.12 release note, which is newer than the v3.0 guide. The guide says Scene changes always wait for the bar.
+Five12 says Scenes always follow each Part's Preset Sync, but didn't say whether that includes the MkI, where the 2.9.96 release note says otherwise.
 :::
 
 **Edit + Select** copies a Scene and **Edit + Skip** pastes it. **Edit + Skip** can also insert a blank Scene.
