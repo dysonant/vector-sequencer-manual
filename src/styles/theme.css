@@ -32,6 +32,16 @@ h1#_top,
 	font-weight: var(--heading-weight);
 }
 
+/* Body text is 18px, up from Starlight's 16px. Headings have their own sizes. */
+.sl-markdown-content {
+	font-size: 1.125rem;
+}
+
+/* Sidebar links are 16px on desktop, up from 14px. They already are on phones. */
+.sidebar-content a {
+	font-size: var(--sl-text-base);
+}
+
 /* Colors apply on screen only, so pages still print dark on white. */
 @media screen {
 	/* The grays are the ones five12.com uses. */
