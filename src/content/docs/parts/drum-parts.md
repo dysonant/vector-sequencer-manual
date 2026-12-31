@@ -14,6 +14,8 @@ Drum Parts have **8 lanes** in the MkII 4.0 beta, up from 4. Support arrived in 
 - **Beta 4:** the Double op and Shift + Clear cover all 8.
 - **Beta 5:** trigger outputs cover all 8. Gate outputs were still to come, and no later note says they were added.
 - **Beta 12:** the screen shows lanes 1 to 4 above lanes 5 to 8, and the Launchpad covers all 8.
+
+Five12 says everything drum-related is meant to cover all 8 lanes, but some [chance ops](#drum-only-chance-ops) don't yet.
 :::
 
 ## Editing
@@ -47,9 +49,7 @@ On a MIDI output's Routing page, turn any encoder to select the Drum Part. **SPR
 
 In Seq Ctl, turn encoder 9 to **DRUM MAP** to set each lane's MIDI note and name.
 
-:::caution[Unconfirmed]
-The v3.0 guide describes the Drum Map for four lanes. The MkII 4.0 beta notes don't say whether it covers all eight.
-:::
+The Drum Map covers every lane in the Part: four in release firmware, and all eight in the MkII 4.0 beta.
 
 | Encoder | Setting |
 |---|---|
@@ -71,8 +71,10 @@ Cell-based algorithms build short random patterns (usually 2 to 8 steps), repeat
 | **SPRS** | Sparse: cell-based, tuned for longer patterns. |
 | **RND1, RND2, RND3** | Increasing randomization. |
 
-The v3.0 guide describes these for four lanes. The MkII 4.0 beta notes don't say how they treat lanes 5 to 8.
+The v3.0 guide describes these for four lanes. In the MkII 4.0 beta they are meant to cover all eight, but the sources don't say what each one does on lanes 5 to 8.
 
 ## Drum-only chance ops
 
 Mute One or More, Mute Voice, and Swap Voice. See [Chance operations](/sequencing/chance/).
+
+In the MkII 4.0 beta, some chance ops don't cover all 8 lanes. Five12 hasn't said which ones.
