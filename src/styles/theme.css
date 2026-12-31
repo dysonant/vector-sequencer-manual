@@ -60,11 +60,14 @@ h1#_top,
 		--sl-color-backdrop-overlay: rgba(0, 0, 0, 0.6);
 	}
 
-	/* The panel yellow is unreadable on white (1.7:1), so the light theme uses a darker shade of it. */
+	/*
+	 * The panel yellow is unreadable on white (1.7:1), so the light theme uses the
+	 * blue of the Part boxes in the overview graphic, src/assets/project-structure.png.
+	 */
 	:root[data-theme='light'] {
-		--sl-color-accent-low: #f8ebc4;
-		--sl-color-accent: #7a5900;
-		--sl-color-accent-high: #4d3800;
+		--sl-color-accent-low: #dce7f7;
+		--sl-color-accent: #3670c7;
+		--sl-color-accent-high: #1d3f73;
 		--sl-color-text-invert: #fff;
 	}
 
@@ -102,6 +105,6 @@ h1#_top,
 
 @media print {
 	:root[data-theme] {
-		--sl-color-accent: #7a5900;
+		--sl-color-accent: #3670c7;
 	}
 }
