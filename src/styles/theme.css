@@ -1,0 +1,99 @@
+/*
+ * The manual's look, matched to five12.com.
+ *
+ * Accent: the yellow of the Run button on the Vector's front panel, sampled
+ * from src/assets/front-panel.png.
+ * Fonts: five12.com uses Arial for text and Proof Medium for headings. Proof is a
+ * commercial font, so Titillium Web, a close free match, stands in for it. To
+ * switch, change --heading-font and --heading-weight.
+ */
+:root {
+	--sl-font: Arial, Helvetica, sans-serif;
+	--heading-font: 'Titillium Web', Arial, sans-serif;
+	--heading-weight: 600;
+}
+
+.site-title,
+.pagination-links .link-title,
+.starlight-aside__title,
+.sidebar-content .large,
+.right-sidebar h2,
+h1#_top,
+.sl-markdown-content :is(h1, h2, h3, h4, h5, h6) {
+	font-family: var(--heading-font);
+	font-weight: var(--heading-weight);
+}
+
+/* Colors apply on screen only, so pages still print dark on white. */
+@media screen {
+	/* The grays are the ones five12.com uses. */
+	:root[data-theme='dark'],
+	[data-theme='dark'] ::backdrop {
+		--sl-color-white: #fff;
+		--sl-color-gray-1: #eee;
+		--sl-color-gray-2: #ddd;
+		--sl-color-gray-3: #bbb;
+		--sl-color-gray-4: #888;
+		--sl-color-gray-5: #666;
+		--sl-color-gray-6: #444;
+		--sl-color-black: #333;
+
+		--sl-color-accent-low: #222;
+		--sl-color-accent: #ecbf44;
+		--sl-color-accent-high: #ecbf44;
+
+		--sl-color-text: #fff;
+		--sl-color-bg-nav: #333;
+		--sl-color-bg-sidebar: #444;
+		--sl-color-bg-inline-code: #222;
+		--sl-color-hairline: #666;
+		--sl-color-hairline-light: #666;
+		--sl-color-hairline-shade: #666;
+		--sl-color-backdrop-overlay: rgba(0, 0, 0, 0.6);
+	}
+
+	/* The panel yellow is unreadable on white (1.7:1), so the light theme uses a darker shade of it. */
+	:root[data-theme='light'] {
+		--sl-color-accent-low: #f8ebc4;
+		--sl-color-accent: #7a5900;
+		--sl-color-accent-high: #4d3800;
+		--sl-color-text-invert: #fff;
+	}
+
+	/* Notes are five12.com's bordered gray boxes. The left edge and title keep the note type's color. */
+	[data-theme='dark'] .starlight-aside {
+		background-color: #444;
+		border: 2px solid #666;
+		border-inline-start: 0.5rem solid var(--sl-color-asides-border);
+		border-radius: 0.5rem;
+	}
+
+	[data-theme='dark'] .starlight-aside--note {
+		--sl-color-asides-text-accent: #fff;
+		--sl-color-asides-border: #aaa;
+	}
+
+	[data-theme='dark'] .pagination-links a {
+		background-color: #444;
+		border: 2px solid #666;
+	}
+
+	/* The thick gray rule five12.com puts between sections. */
+	[data-theme='dark'] .page > header {
+		border-bottom: 0.25rem solid #777;
+	}
+
+	[data-theme='dark'] .sl-markdown-content th {
+		background-color: #555;
+	}
+
+	[data-theme='dark'] .sl-markdown-content :is(th, td):first-child {
+		padding-inline-start: 0.75rem;
+	}
+}
+
+@media print {
+	:root[data-theme] {
+		--sl-color-accent: #7a5900;
+	}
+}

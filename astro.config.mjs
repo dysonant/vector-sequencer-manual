@@ -1,4 +1,5 @@
 // @ts-check
+import { readFileSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import { satteri } from '@astrojs/markdown-satteri';
@@ -10,6 +11,8 @@ import { baseLinks } from './scripts/base-links.mjs';
 const site = 'https://dysonant.github.io';
 const base = '/vector-sequencer-manual';
 
+const defaultDark = readFileSync(new URL('./scripts/default-dark.js', import.meta.url), 'utf8');
+
 const section = (label, directory) => ({ label, items: [{ autogenerate: { directory } }] });
 
 export default defineConfig({
@@ -20,6 +23,8 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'Vector Sequencer Manual',
+			customCss: ['@fontsource/titillium-web/latin-600.css', './src/styles/theme.css'],
+			head: [{ tag: 'script', content: defaultDark }],
 			sidebar: [
 				{ label: 'Overview', link: '/' },
 				section('Getting started', 'getting-started'),
