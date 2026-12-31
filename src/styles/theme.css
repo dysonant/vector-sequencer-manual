@@ -3,14 +3,22 @@
  *
  * Accent: the yellow of the Run button on the Vector's front panel, sampled
  * from src/assets/front-panel.png.
- * Fonts: five12.com uses Arial for text and Proof Medium for headings. Proof is a
- * commercial font, so Titillium Web, a close free match, stands in for it. To
- * switch, change --heading-font and --heading-weight.
+ * Fonts: Arial for text and Proof Medium for headings, as on five12.com. Proof is
+ * a commercial font by Hanno Bennert, used here under Five12's license. The file
+ * comes from https://five12.com/hq/fonts/Proof-Medium.otf.
  */
+@font-face {
+	font-family: 'Proof Medium';
+	src: url('../assets/fonts/Proof-Medium.otf') format('opentype');
+	/* One file covers every weight, so browsers don't fake a bold. */
+	font-weight: 400 700;
+	font-display: swap;
+}
+
 :root {
 	--sl-font: Arial, Helvetica, sans-serif;
-	--heading-font: 'Titillium Web', Arial, sans-serif;
-	--heading-weight: 600;
+	--heading-font: 'Proof Medium', Arial, sans-serif;
+	--heading-weight: 500;
 }
 
 .site-title,

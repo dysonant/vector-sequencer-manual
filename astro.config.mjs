@@ -23,7 +23,7 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'Vector Sequencer Manual',
-			customCss: ['@fontsource/titillium-web/latin-600.css', './src/styles/theme.css'],
+			customCss: ['./src/styles/theme.css'],
 			head: [{ tag: 'script', content: defaultDark }],
 			sidebar: [
 				{ label: 'Overview', link: '/' },
