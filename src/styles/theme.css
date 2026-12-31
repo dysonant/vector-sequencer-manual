@@ -37,8 +37,13 @@ h1#_top,
 	font-size: 1.125rem;
 }
 
-/* Sidebar links are 16px on desktop, up from 14px. They already are on phones. */
-.sidebar-content a {
+/*
+ * Links in both sidebars are 16px, and so is the "On this page" bar that
+ * replaces the right sidebar in narrower windows.
+ */
+.sidebar-content a,
+.right-sidebar a,
+mobile-starlight-toc summary {
 	font-size: var(--sl-text-base);
 }
 
